@@ -1,0 +1,76 @@
+{
+  "kind": "build_request",
+  "title": "Add exercise catalog table with set counts",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "text": "Create a new page or section that displays a table showing all available exercise types with their corresponding number of sets to perform",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "MI PIACEREBBE AVERE UNA TABELLA CON TUTTI I TIPI DI ESERCIZI  E QUANTE SERIE DA FARE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Table displays all exercise types available in the app",
+        "Each row shows the exercise name and the number of sets recommended",
+        "Table is accessible from the main navigation",
+        "Visual styling is consistent with the existing vibrant purple/pink gradient theme"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add a backend function that returns a complete list of all exercises with their metadata including recommended set counts",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "MI PIACEREBBE AVERE UNA TABELLA CON TUTTI I TIPI DI ESERCIZI  E QUANTE SERIE DA FARE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend exposes a query function that returns all exercises",
+        "Each exercise record includes name, instructions, and recommended sets",
+        "Function is callable from the frontend via the actor hook"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add navigation link in the Layout component header to access the exercise catalog table",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation item appears in the sticky header alongside existing links",
+        "Link uses consistent styling with existing navigation items",
+        "Link text clearly indicates it leads to the exercise catalog"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify frontend/src/hooks/useInternetIdentity.ts",
+    "Do not modify frontend/src/hooks/useActor.ts",
+    "Do not modify frontend/src/main.tsx",
+    "Do not modify any files in frontend/src/components/ui",
+    "Maintain single-actor architecture in backend/main.mo"
+  ],
+  "nonGoals": [
+    "Adding exercise filtering or search functionality",
+    "Allowing users to customize set counts",
+    "Creating exercise categories or groupings",
+    "Adding new exercise types beyond what already exists"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add exercise catalog table with set counts",
+  "requirements": [
+    {
+      "id": "REQ-7",
+      "summary": "Create exercise catalog page displaying all exercises with recommended set counts in a table format",
+      "acceptanceCriteria": [
+        "Table displays all exercise types available in the app",
+        "Each row shows the exercise name and the number of sets recommended",
+        "Table is accessible from the main navigation",
+        "Visual styling is consistent with the existing vibrant purple/pink gradient theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ExerciseCatalogPage.tsx",
+          "operation": "create",
+          "description": "Create a new page component that fetches all exercises via the getRoutineMeta backend function and displays them in a table. Each row shows exercise name and recommended sets. Use consistent gradient styling with card components and shadcn/ui Table components for the data display. Handle loading and error states appropriately."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Add a new React Query hook useRoutineMeta that calls the backend getRoutineMeta function to fetch the complete list of exercises with metadata including recommended set counts. Configure appropriate query keys and return the typed ExerciseMeta array."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Register a new route for the exercise catalog page at path /catalog that renders the ExerciseCatalogPage component. Add the route configuration within the existing TanStack Router setup alongside the workout and history routes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add navigation link to exercise catalog in the Layout header",
+      "acceptanceCriteria": [
+        "Navigation item appears in the sticky header alongside existing links",
+        "Link uses consistent styling with existing navigation items",
+        "Link text clearly indicates it leads to the exercise catalog"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Add a new navigation link to the exercise catalog page (/catalog) in the sticky header navigation. Place it alongside existing Workout and History links. Use consistent Link component styling and label it clearly as 'Exercise Catalog' or 'Exercises'. Maintain the existing gradient styling and responsive layout."
+        }
+      ]
+    }
+  ]
+}

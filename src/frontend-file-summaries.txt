@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for workout, exercise catalog, and history pages, all wrapped in a Layout component.",
+  "frontend/src/main.tsx": "Application entry point that wraps the app with QueryClient, InternetIdentity providers, and adds the Sonner Toaster component for notifications.",
+  "frontend/src/components/Layout.tsx": "Main layout component providing consistent header with navigation (Workout, Exercises, History), gradient background, and footer with attribution across all pages.",
+  "frontend/src/pages/WorkoutPage.tsx": "Primary workout page displaying today's exercise, timer, completion button, and progress tracker in a responsive grid layout.",
+  "frontend/src/pages/HistoryPage.tsx": "History page showing total workouts completed and a detailed list of past workout sessions with exercise images and timestamps.",
+  "frontend/src/components/ExerciseDisplay.tsx": "Component displaying exercise details including name, demonstration image, and step-by-step instructions in a numbered list format.",
+  "frontend/src/components/WorkoutTimer.tsx": "Countdown timer component with configurable duration (15-20 minutes), start/pause/reset controls, and visual progress indicator.",
+  "frontend/src/components/CompleteWorkoutButton.tsx": "Button component for marking workouts as complete, with loading states and success feedback using toast notifications.",
+  "frontend/src/components/ProgressTracker.tsx": "Progress statistics component showing total workouts, weekly and monthly counts with motivational messages based on achievement levels.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching today's exercise, workout history, exercise catalog metadata, and completing exercises with automatic cache invalidation.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining energetic purple/pink gradient theme for both light and dark modes with bold typography defaults.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with Inter font family and maintaining the existing color token system and utilities.",
+  "frontend/src/pages/ExerciseCatalogPage.tsx": "Exercise catalog page displaying all available exercises with their recommended set counts in a responsive table format with loading and error states."
+}

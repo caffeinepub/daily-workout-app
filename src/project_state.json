@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Daily workout app with single daily exercise, 15-20 minute timer, clear instructions with images, and progress tracking for body toning",
+  "architectural_notes": [
+    "Single daily exercise approach for simplicity",
+    "Fixed duration workouts (15-20 minutes)",
+    "Visual-first interface with exercise images"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-display-a-single-daily-exercise-with-clear-instructions-including-exercise-name-step-by-step-instructions-and-accompanying-images-showing-proper-form",
+      "title": "Display a single daily exercise with clear instructions including exercise name, step-by-step instructions, and accompanying images showing proper form",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-countdown-timer-that-runs-for-15-20-minutes-with-start-pause-and-reset-controls",
+      "title": "Implement a countdown timer that runs for 15-20 minutes with start, pause, and reset controls",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-progress-tracking-system-that-records-completed-workouts-and-displays-workout-history",
+      "title": "Create a progress tracking system that records completed workouts and displays workout history",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-motivating-and-energetic-visual-theme-with-vibrant-colors-bold-typography-and-clean-layout-that-emphasizes-fitness-and-daily-commitment",
+      "title": "Design a motivating and energetic visual theme with vibrant colors, bold typography, and clean layout that emphasizes fitness and daily commitment",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-exercise-demonstration-images-as-static-assets-in-frontend-public-assets-generated",
+      "title": "Render generated exercise demonstration images as static assets in frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-new-page-or-section-that-displays-a-table-showing-all-available-exercise-types-with-their-corresponding-number-of-sets-to-perform",
+      "title": "Create a new page or section that displays a table showing all available exercise types with their corresponding number of sets to perform",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-navigation-link-in-the-layout-component-header-to-access-the-exercise-catalog-table",
+      "title": "Add navigation link in the Layout component header to access the exercise catalog table",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display single daily exercise with instructions and images",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement 15-20 minute workout timer",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add progress tracking system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Backend provides daily exercise rotation logic that serves a different exercise each day",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add table displaying all exercise types with number of sets for each",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add a backend function that returns a complete list of all exercises with their metadata including recommended set counts",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Daily Workout App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
